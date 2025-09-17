@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WindBorne Constellation — Last 24h (with Live Weather)</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="panel">
+      <h1>WindBorne Constellation — last 24 hours</h1>
+      <span class="pill" id="count">loading…</span>
+      <span class="muted">| Scrub hour:</span>
+      <input id="hour" type="range" min="0" max="23" step="1" value="0" />
+      <span class="badge" id="labelHour">Now</span>
+      <span class="muted" id="status"></span>
+    </div>
+    <div class="legend">
+      <span class="muted">Tips: Click a balloon for live weather • Drag the slider to see positions “hours ago”.</span>
+    </div>
+  </header>
+
+  <div id="map"></div>
+
+  <footer>
+    <span class="muted">Data: WindBorne live constellation (positions for 0–23h ago). Weather: Open-Meteo current conditions.</span>
+  </footer>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="" crossorigin=""></script>
+<script src="main.js" type="module"></script>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+ :root { --paper:#fff; --ink:#0b0c10; --muted:#6b7280; }
+    html,body { height:100%; margin:0; font-family:system-ui, -apple-system, Segoe UI, Roboto, Inter, sans-serif; color:var(--ink); background:#f6f7fb; }
+    #app { display:grid; grid-template-rows:auto 1fr auto; height:100%; }
+    header, footer { padding:10px 14px; background:var(--paper); border-bottom:1px solid #e5e7eb; }
+    header h1 { font-size:16px; margin:0; }
+    #map { width:100%; height:100%; }
+    .panel { display:flex; gap:12px; align-items:center; font-size:14px; color:#111827; }
+    .muted { color:var(--muted); }
+    input[type="range"] { width:260px; }
+    .badge { display:inline-block; background:#eef2ff; color:#3730a3; border:1px solid #c7d2fe; padding:2px 8px; border-radius:999px; font-size:12px; }
+    .legend { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+    .pill { background:#f3f4f6; border:1px solid #e5e7eb; padding:2px 8px; border-radius:999px; font-size:12px; }
+    /* mobile tweaks */
+    @media (max-width:640px){ header { position:sticky; top:0; z-index:10 } .panel{ flex-wrap:wrap } }
